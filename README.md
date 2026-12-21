@@ -196,6 +196,6 @@ class AIMLEngineer:
 
 *Always building. Always shipping. NEXUS never sleeps.*
 
-By Ayushh
+By Ayushh Singh
 
 </div>
